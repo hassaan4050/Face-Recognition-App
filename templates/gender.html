@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block bodyblock %}
+
+<div class="container">
+
+    <div class="row">
+        <div class="col">
+            <br><br>
+
+            <h3 class="display-8">Gender Classification</h3>
+            <p>Upload an image(.jpg, .jpeg, png), our model will detect face and classify the image according to the gender</p>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+                <div class="input-group">
+
+                    <input type="file" class="form-control" name="image_name" required>
+                    <input type="submit" value="Upload & Predict" class="btn btn-outline-primary">
+                </div>
+            </form>
+        </div>
+
+        <div class="col-8">
+
+            {% if fileupload %}
+
+            <br><br>
+
+            <h3 class="display-8">Predicted Image</h3>
+            <img src="/static/predict/" class="image-fluid" alt="" width="200">
+            
+            {% endif %}
+
+        </div>
+    </div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+{% endblock %}
